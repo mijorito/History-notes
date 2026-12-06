@@ -8,8 +8,8 @@
 
 ### Origin of Race and Ethnicity:
 
-- ==🟣Race is a category of people that share certain distinctive traits, based on biological connections.
-- ==🟣 Ethnicity is a category of people that share a common language, history, religion, and customs. Non biological traits.
+- ==Race is a category of people that share certain distinctive traits, based on biological connections.
+- ==Ethnicity is a category of people that share a common language, history, religion, and customs. Non biological traits.
 
 - Race was introduced in the year 1528 by the European naturalists and anthropologists.
 - They created the category of humans around 1732
@@ -22,14 +22,14 @@
 
 - In 1619 the 1st slave reached the shore of modern Virginia.
 - 88,000 Africans were removed annually.
-- ==🟣1776 there was 2.5 million slaves in the south, 4 million by 1860.==
+- ==1776 there was 2.5 million slaves in the south, 4 million by 1860.==
 - Trafficking slaves was highly competitive and highly profitable. 
 - Europeans did not penetrate the interior parts of Africa until mid 1800's,
 - They used costal tribes to get people from Africa.
 - They played the role of middlemen in trade of humans for hardware, cloth, guns, and rum.
 - New York had slaves as early as 1626 by the Dutch until 1827.
 - At 1817 New York passed a law that freed all slaves born after 1799.
-- ==🟣Portugal was the first to bring back 5 slaves to the king in 1444.==
+- ==Portugal was the first to bring back 5 slaves to the king in 1444.==
 - Atlantic crossing was the worst type slave carriage, size varied from large to small.
 - Fewer then 1/2 slaves survived crossing of large packs.
 - The slaves sustained empire's wealth to silver tobacco, cotton.
@@ -41,10 +41,11 @@
 - They were aimed at keeping the former slaves as close to slaves as they could within the law.
 - They kept them from from being being equal to as the white man.
 - Developed a way of keeping the two races separated from each other.
-- ==🟣North was as racist as the south.==
+- == North was as racist as the south.==
 
 ### Black Wall Street Massacre
 
 - Also known as the Tulsa Race Massacre, happened in May 31 until June 1 1921.
-- ==🟣35 street section of Green wood tulsa known as Black wall street.==
+- ==35 street section of Green wood tulsa known as Black wall street.==
 - Center of the worst racialy violance motevated area in A
+- bajblacjlaah
