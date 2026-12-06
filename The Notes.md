@@ -1,4 +1,9 @@
 
+
+| Aim                                                                                                 | Date |
+| --------------------------------------------------------------------------------------------------- | ---- |
+| [[#Aim What are the origins of slavery, discrimination and their legacy like in American history?]] |      |
+
 ## Aim : What are the origins of slavery, discrimination and their legacy like in American history?
 
 ### Origin of Race and Ethnicity:
@@ -25,4 +30,21 @@
 - New York had slaves as early as 1626 by the Dutch until 1827.
 - At 1817 New York passed a law that freed all slaves born after 1799.
 - ==🟣Portugal was the first to bring back 5 slaves to the king in 1444.==
-- Atlantic
+- Atlantic crossing was the worst type slave carriage, size varied from large to small.
+- Fewer then 1/2 slaves survived crossing of large packs.
+- The slaves sustained empire's wealth to silver tobacco, cotton.
+
+### Segregation in America
+
+- Reconstruction was from 1865 to 1877 to rebuild the south.
+- Jim Crow and Black codes happened once reconstruction ended in in 1877 in the south.
+- They were aimed at keeping the former slaves as close to slaves as they could within the law.
+- They kept them from from being being equal to as the white man.
+- Developed a way of keeping the two races separated from each other.
+- ==🟣North was as racist as the south.==
+
+### Black Wall Street Massacre
+
+- Also known as the Tulsa Race Massacre, happened in May 31 until June 1 1921.
+- ==🟣35 street section of Green wood tulsa known as Black wall street.==
+- Center of the worst racialy violance motevated area in A
