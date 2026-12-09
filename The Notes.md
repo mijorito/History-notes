@@ -1,9 +1,4 @@
 
-
-| Aim                                                                                                 | Date |
-| --------------------------------------------------------------------------------------------------- | ---- |
-| [[#Aim What are the origins of slavery, discrimination and their legacy like in American history?]] |      |
-
 ## Aim : What are the origins of slavery, discrimination and their legacy like in American history?
 
 ### Origin of Race and Ethnicity:
