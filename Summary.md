@@ -5,7 +5,7 @@
 - The Articles took effect in 1781-3-2
 - Central government was weak so a new constitution was formed, the Constitution
 - 3 branches of government: Judicial, Legislative and Executive
-- The presidential **[unclear]** powers were decreased
+- The presidential powers were decreased
 - 66% or 2/3rds rule
 - Combination of NJ and V plan
 - Creation of a bicameral government
@@ -26,11 +26,116 @@
 - Marbury vs Madison asserted judicial review
 - Same year Jefferson bought the Louisiana Purchase
 - John Madison came into office as a Fed critic
-- The second elected president **[unclear]** passed the Alien and Sedition Act, which made criticizing the government illegal. Backfired because of violation of the 1st Amendment
+- The second elected president John Jay passed the Alien and Sedition Act, which made criticizing the government illegal. Backfired because of violation of the 1st Amendment
 - War of 1812: British troops invaded Washington and burned down the White House, but Dolly Madison saved a portrait of Washington
 - Treaty of Ghent ended the war on Dec 21st 1814
 - The final one was the Battle of Orleans
 - Slaves kept escaping into Spain even though the South was a place of "happiness," so Monroe sent Adams to buy Florida so the slaves won't escape
 - The Monroe Doctrine kept European conflict out of the Americas.
+# #3:
+- The Missouri Compromise pushed Maine as a state for equal balance
+- Andrew Jackson ran for presidency but lost and called it a corrupt bargain
+- Henry Clay gave his supporters' vote to Adams in exchange for the position of Secretary of State
+- Jackson created the Democratic Republican
+- 1828 Adams vs Jackson and Jackson won
+- President Jackson took advantage of the spoils system
+- Second reform movement happened mid 1800s
+- Taking on social issues like drinking while spreading the word of God
+- 1837 women started activation for equal rights
+- Seneca Falls was a meeting by women that discussed gender equality between women and men
+- 1840 the Whigs won with William Henry Harrison
+- William Henry Harrison dies
+- John Tyler succeeds Harrison 30 days later
+- John Tyler established the US–Canada border.
+# #4:
+- Manifest Destiny became popular, with main attractions being Oregon and California
+- Treaty of Fort Laramie was signed
+- Mexico encouraged settlement but closed the borders afterwards
+- Battle of Alamo: a 13-day siege where the Americans won and annexed Texas
+- General Zachary was sent to make war between Mexico and US, which ultimately gives California to the US
+- The Wilmot Proviso was made that would ban slavery and indentured servitude if passed
+- The Free Soil Party opposed the spread of slavery into the west territory
+- Whigs' Zachary Taylor won
+- 1848 gold is discovered in California, which invited foreign miners for a gold rush, so California became popular
+- California sought statehood but it would throw off the free and slave state balance
+- Compromise of 1850 was denied but then accepted
+- Underground Railroads saved slaves' escape into the North
+- Kansas–Nebraska Act leads to Bleeding Kansas
+# #5:
+- North is bigger, stronger, richer, better, but South has agrecultural but they were weak, and poor
+- Ulysses S. Grant vs Lee
+- South wanted to lure northern soldiers to play victim and to prove that they were an individual nation
 
+# #6:
+- Civil War ended April 9th 1865
+- Last slave freed June 19th 1865
+- First stage of Reconstruction was the Emancipation Proclamation
+- 1st presidential plan was lenient towards the South, so Lincoln got shot and Johnson replaced him
+- Johnson wanted to punish the South elite
+- A lot of oaths and loyalty pledges
+- Secession was declared illegal
+- Radical Republicans had 3 goals:
+    - For Republicans to become powerful
+    - **[unclear]** leaders to **[unclear]**
+    - Help freed slaves reach social equality
+- Republicans created the Freedmen's Bureau
+- Produced schools and education for freed Blacks
+- President Johnson wanted it gone
+- New state governments passed laws that deconstructed the Bureau
+- Jim Crow and Black Codes pushed away Black rights
+- Also separation in between the two races, and so quality of life for former slaves significantly decreased
+- 14th and 15th Amendments: giving freed Black people rights and right to **[cut off]**
+- Black Codes applied: poll tax, literacy tests, grandfather laws that made voting for the Black impossible
+- Radicals wanted Johnson to get impeached because he did not do much
+- Two groups formed: the carpetbaggers and scalawags
+- Reconstruction continued under President Grant, who **[unclear]** at ending the KKK
+- Rutherford betrayed his party for presidency
+- He destroyed Reconstruction in the South
 
+# #7:
+- Group of former Confederates from the KKK
+- Tortured and hated the Blacks, which resulted in a lot of violence, terror and leading white supremacy.
+- The East industrial nation needed more resources from the West, so when copper, silver and gold were discovered it pulled riches-seeking settlers
+- After all the resources were stripped off a town, it became a ghost town
+- With all the settlement, people discovered the Great Plains
+- Large flat with a lot of buffalo
+- The Texas Longhorn was made to withstand the harsh environment
+- The East industry needed more food, especially meat with the growing population, so ranching became a profitable business for many
+- Natives of the West were nomads that followed the buffalo. They had a special spiritual connection to the plains and the buffalo
+- Since the white settlers had put years of pressure on them, taking their land, buffalo and driving them out of their homes, they started hating them
+- They refused to assimilate with the whites
+- The government sped up settlement with the Homestead Act
+- For 10 dollars, settlers got 160 acres of land, and if they lived there for 5 years they would get to own the land
+- This was a scam because life was very hard on the plains
+- Harsh summer, insects made crop growing impossible, considering if you got crops planted on the dry infertile land
+- Large population of buffalo were killed by pro hunters; train track builders also kept killing buffalo in front of them
+- Many Natives hated people
+	- 300 Lakota men, women and children were killed
+
+# #8:
+- Early 1900s, America is the world industry leader
+- Petroleum was needed so the oil industry was made
+- People wanted big business off of small business / laissez-faire
+- Demand + supply ↑, supply + demand, sometimes ↑
+- Businesses get more if workers have more money to spend
+- Graham Bell invented the telephone and AT&T
+- Lincoln signed the Pacific Railroad Act, which finished May/10/1869
+- Time zones were created by the Railroad association
+- A corp is a company owned by many people but treated by law as one
+- Investing allowed for new tech and inventions
+- Small business poor / cannot make money with high cost, low stock, so during hard times either close or get run over by big business
+- Stocks control economy: if stocks good, economy good; if stocks bad, economy bad.
+- Good stock market = Bull Market
+- Bad stock market = Bear Market
+- When good econ → bad econ = Recession ↓
+    - Higher prices for goods
+    - Higher inflation
+    - Lower employment
+- When bad econ → worst econ = Depression ↓
+    - Highest prices of goods
+    - Highest inflation
+    - Lowest employment
+- When bad/worst econ → good econ = Recovery ↑
+    - Better prices
+    - Better inflation
+    - Higher employment
