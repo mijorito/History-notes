@@ -1,8 +1,12 @@
 
 
-| Aim                                                                                                 | Date |
-| --------------------------------------------------------------------------------------------------- | ---- |
-| [[#Aim What are the origins of slavery, discrimination and their legacy like in American history?]] |      |
+| Sections                          |     |
+| --------------------------------- | --- |
+| [[#Origin of Race and Ethnicity]] |     |
+| [[#Slave trade in colonies]]      |     |
+| [[#Segregation in America]]       |     |
+| [[#Black Wall Street Massacre]]   |     |
+| [[#Quick write]]                  |     |
 
 ## Aim : What are the origins of slavery, discrimination and their legacy like in American history?
 
@@ -47,5 +51,27 @@
 
 - Also known as the Tulsa Race Massacre, happened in May 31 until June 1 1921.
 - ==35 street section of Green wood tulsa known as Black wall street.==
-- Center of the worst racialy violance motevated area in A
-- bajblacjlaah
+- Center of the worst racially violence motivated area in American history.
+- Started by a 19 year old black shoe shine Dick Rowland accused of assaulting a 17 year old white elevator operator Sarah Page.
+- Rowland was taken into custody and was arrested,
+- while he was at jail a mod was forming
+- 75 black veterans came to the jail to protect Rowland,
+- an elderly white men tried to disarm one of the veterans.
+- The mobs started to invade the homes,
+- burning and killing as many black people as possible.
+
+#### Quick write:
+	What is your oppinion about the Tulsa Masacre of 1921?
+	What can we learn from it and use it to better our socialty?
+
+### Rise of the Ku Klux Klan
+
+- 1866 a group of former confedrates started an all white club,
+- founded in Pulski Tennessee.
+- Became a secret society, named the Ku Klux Klan AKA the KKK,
+- Known as the invisible empire of the south. 
+- 1st Grand dragon was the former General Nathen Redford Forrest.
+- Held white supremacy in the south, he used violence, lynching, and terror to keep former slaves out of power.
+- The members of the Club wore robes, hoods, and dresses like evil forces, riding in the darkness of the night.
+
+
