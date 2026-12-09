@@ -76,7 +76,7 @@
 - Secession was declared illegal
 - Radical Republicans had 3 goals:
     - For Republicans to become powerful
-    - **[unclear]** leaders to **[unclear]**
+    - Confederate leaders to chill
     - Help freed slaves reach social equality
 - Republicans created the Freedmen's Bureau
 - Produced schools and education for freed Blacks
@@ -84,11 +84,11 @@
 - New state governments passed laws that deconstructed the Bureau
 - Jim Crow and Black Codes pushed away Black rights
 - Also separation in between the two races, and so quality of life for former slaves significantly decreased
-- 14th and 15th Amendments: giving freed Black people rights and right to **[cut off]**
+- 14th and 15th Amendments: giving freed Black people rights and right to vote
 - Black Codes applied: poll tax, literacy tests, grandfather laws that made voting for the Black impossible
 - Radicals wanted Johnson to get impeached because he did not do much
 - Two groups formed: the carpetbaggers and scalawags
-- Reconstruction continued under President Grant, who **[unclear]** at ending the KKK
+- Reconstruction continued under President Grant, who failed at ending the KKK
 - Rutherford betrayed his party for presidency
 - He destroyed Reconstruction in the South
 
