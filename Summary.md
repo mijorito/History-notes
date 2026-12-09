@@ -62,9 +62,16 @@
 - Underground Railroads saved slaves' escape into the North
 - Kansas–Nebraska Act leads to Bleeding Kansas
 # #5:
-- North is bigger, stronger, richer, better, but South has agrecultural but they were weak, and poor
-- Ulysses S. Grant vs Lee
-- South wanted to lure northern soldiers to play victim and to prove that they were an individual nation
+- South was frustrated with North wanting to stop slavery going west.
+- So it threatened secession and seperation from the union
+- So it made the lost cause a reason giving them the reason to secead, and it was that the North was violating there state rights.
+- But the North was just agenst moving slavery west, not trying to take it away.
+- Another reason was sectionalism. The fact that North was bigger, stronger, and richer, but South has agricultural, relied on cash crops but they were weak, and poor.
+- William Loyed made a new party called the libirals.
+- Former slaves like Fredrick Douglass became abolishionists.
+- Harrit Beacher Stove wrote a book named "Uncle Toms Cabin", talking about the brutality slaves indured in the south.
+- A war started between North and South
+- Ulysses S. Grant from the North vs Lee from South. 
 
 # #6:
 - Civil War ended April 9th 1865
