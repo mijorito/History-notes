@@ -64,14 +64,3 @@
 	What is your oppinion about the Tulsa Masacre of 1921?
 	What can we learn from it and use it to better our socialty?
 
-### Rise of the Ku Klux Klan
-
-- 1866 a group of former confedrates started an all white club,
-- founded in Pulski Tennessee.
-- Became a secret society, named the Ku Klux Klan AKA the KKK,
-- Known as the invisible empire of the south. 
-- 1st Grand dragon was the former General Nathen Redford Forrest.
-- Held white supremacy in the south, he used violence, lynching, and terror to keep former slaves out of power.
-- The members of the Club wore robes, hoods, and dresses like evil forces, riding in the darkness of the night.
-
-
